@@ -1,0 +1,5 @@
+{
+  "name": "Snap & Slide Puzzle",
+  "description": "A dynamic slide puzzle game where you can capture photos and turn them into challenging puzzles instantly.",
+  "requestFramePermissions": ["camera"]
+}
